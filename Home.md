@@ -5,4 +5,6 @@ There is an installer.sh file that you can use to install this program to a linu
 
 However, for linux users, there are some extra steps that you need to take before you can run vod-dl from anywhere on the command line. You need to add ~/.usr/bin, where vod-dl is installed, to your PATH. The way you can do this is by editing a file that runs at the startup of your computer, like .bashrc, and add this:
 ```PATH=$PATH:~/.usr/bin```
-Also, in order to install installer.sh you must authenticate it with your sudo password a couple of times, since it requires the installation of python3, pip3, and twitch-dl using pip.
+Also, you must install python3 and pip3 prior to installing or running vod-dl.
+
+In order to install installer.sh you might need authenticate it with your sudo password a couple of times, since it installs twitch-dl with pip3.
